@@ -1,6 +1,6 @@
 # Architektur
 
-# Einführung und Ziele
+## Einführung und Ziele
 
 Das Projekt DiRAm (_Digitale Registrierung und Anmeldung_) ist ein SW/HW-Projekt zur Unterstützung von Verwaltungs- und Anmeldeprozessen des _Treffpunkt Deutsch Heilbronn_. 
 
@@ -21,7 +21,7 @@ Dazu gehören:
 
 - relevante Stakeholder und deren Erwartungshaltung.
 
-## Aufgabenstellung
+### Aufgabenstellung
 
 <div class="formalpara-title">
 
@@ -69,4 +69,4 @@ Als Mentor möcht ich meine Anmeldedaten einfach an den _Treffpunkt Deutsch_ üb
 
 Als Administrator des DiRAm Projekts möchte ich alle Anmeldedaten in einer Datenbank verwalten.  ...
 
-## Bedienungsanleitung
+# Bedienungsanleitung
