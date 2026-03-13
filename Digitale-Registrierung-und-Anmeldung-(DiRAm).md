@@ -46,16 +46,22 @@ Die o.g. Aufgaben werden heute teils händisch und auf Basis von Google Docs Tab
 
 **Use Case 1: Neuregistrierung Mentee**
 
-Als Mentee möchte ich mich auf einfache Art und Weise über mein Handy oder an einem PC beim _Treffpunkt Deutsch_ anmelden, um  
-direkten Zugang zu den Trainings zu erhalten. Dabei bekomme ich direkt Feedback über meine e-Mail, dass der Vorgang erfolgreich war.
+Als Mentee möchte ich mich auf einfache Art und Weise über mein Handy oder an einem PC beim _Treffpunkt Deutsch_ anmelden, um
+direkten Zugang zu den Trainings zu erhalten. Dabei bekomme ich direkt Feedback per e-Mail, dass der Vorgang erfolgreich war.
 
-**Use Case 2: Neuregistrierung Meontor:innen**
+**Use Case 2: Neuregistrierung Mentor:innen**
 
-Als Mentor möcht ich meine Anmeldedaten einfach an den _Treffpunkt Deutsch_ übermitteln, um mich als beuer Mentor zur Verfügung zu stellen. Dabei bekomme ich direkt Feedback über meine e-Mail, dass der Vorgang erfolgreich war.
+Als Mentor möchte ich meine Anmeldedaten einfach an den _Treffpunkt Deutsch_ übermitteln, um mich als neuer Mentor zur Verfügung zu stellen. Dabei bekomme ich direkt Feedback per e-Mail, dass der Vorgang erfolgreich war.
 
 **Use Case 3: Verwaltung der Datenbank**
 
-Als Administrator des DiRAm Projekts möchte ich alle Anmeldedaten in einer Datenbank verwalten.  ...
+Als Administrator des DiRAm Projekts möchte ich alle Anmeldedaten in einer Datenbank verwalten, so dass ich einfach ermitteln kann welche Mentees und Mentor:innen registriert sind und deren Datensätze ändern oder löschen kann.
+
+**Use Case 4: Zuordnung der Trainingsplätze**
+
+Als Mentor kann ich mich zu einem Trainingsplatz zuordnen, so dass das Anmelde-Team sieht welchen Tisch ich reserviert habe.
+
+usw. ...
 
 ---
 
