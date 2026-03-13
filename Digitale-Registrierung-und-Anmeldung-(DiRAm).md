@@ -1,6 +1,4 @@
-# Übersicht
-
-## Architektur
+# Architektur
 
 # Einführung und Ziele
 
