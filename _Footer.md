@@ -1,1 +1,1 @@
-![alt](https://github.com/Rajazzo/TPD/blob/main/TPD-Management/images/treffpunkt-deutsch-logo.jpg)
+![alt](https://github.com/Rajazzo/TPD/blob/main/TPD/images/treffpunkt-deutsch2.png)
