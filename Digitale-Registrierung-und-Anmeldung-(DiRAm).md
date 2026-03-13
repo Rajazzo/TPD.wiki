@@ -9,18 +9,6 @@ Die Organisationsabläufe für die Anmeldung von Mentees, deren Zuordnung zu wec
 Daher war die Idee, diesen Anmeldeprozess mit Hilfe digitaler Prozesse flüssiger und schneller zu gestalten.
 Die Anforderungen an das System kommen im wesentlichen von den Hauptverantwortlichen und den Personen, die den Anmeldeprozess gestalten. 
 
-Dazu gehören:
-
-- zugrunde liegende Geschäftsziele,
-
-- wesentliche Aufgabenstellungen,
-
-- wesentliche funktionale Anforderungen,
-
-- Qualitätsziele für die Architektur und
-
-- relevante Stakeholder und deren Erwartungshaltung.
-
 ### Aufgabenstellung
 
 <div class="formalpara-title">
