@@ -1,4 +1,5 @@
 # Treffpunkt Deutsch Wiki
+
 Willkommen auf der **Treffpunkt Deutsch** Wiki Seite.
 
 Diese Seite ist für die **interne** Kommunikation der Organisatoren und der Mentoren des Treffpunkts Deutsch.
@@ -7,7 +8,9 @@ Des weiteren sollen hier auch Hinweise und Bedienungsanleitungen für die Mentor
 Die **externe** Kommunikation des Treffpunkt Deutsch erfolgt über die offizielle [TPD Homepage](https://www.treffpunkt-deutsch.org/).
 
 ## Onboarding für neue Mentoren
+
 ### Ablauf der Anmeldung am TPD Tag 
+
 TPD Tag ist jeweils montags
 * 14:00 - 14:30 Uhr - Vorbereitung durch das Orga-Team
 * 14:30 - 15:00 Uhr - Eintreffen der Mentoren, Platzwahl und Registrierung der Tische
@@ -15,12 +18,18 @@ TPD Tag ist jeweils montags
 * 15:00 - 17:00 Uhr - Lernphase
 
 ### Lehr- und Lernmaterialien
+
 - siehe <https://www.treffpunkt-deutsch.org/lernmaterialien>
 
 ## Projekt DiRAm
+
 Das Projekt DiRAm - _Digitale Registrierung und Anmeldung_ - hat zum Ziel den Anmeldeprozess und die Tischzuordnung am TPD Tag zu optimieren. Dazu sind die Daten der Mentoren und Mentees in einer Datenbank hinterlegt und können dann bei der Anmeldung schnell zugewiesen werden.
 
 Alle weiteren Details, siehe [DiRAm Projektseiten](https://github.com/Rajazzo/TPD/wiki/Digitale-Registrierung-und-Anmeldung-(DiRAm))
 
+##Badge Generierung
+
+Jeder Mentor benötigt zukünftig ein Badge mit einem QR Code und einem Namen. Dieser Badge wird zur digitalen Anmeldung an den Trainingstagen benötigt.
+ 
  
  
