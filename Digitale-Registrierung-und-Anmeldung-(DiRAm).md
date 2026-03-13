@@ -57,4 +57,10 @@ Als Mentor möcht ich meine Anmeldedaten einfach an den _Treffpunkt Deutsch_ üb
 
 Als Administrator des DiRAm Projekts möchte ich alle Anmeldedaten in einer Datenbank verwalten.  ...
 
+---
+
+### Qualitätsziele
+
+....
+
 # Bedienungsanleitung
