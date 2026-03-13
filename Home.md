@@ -7,6 +7,15 @@ Des weiteren sollen hier auch Hinweise und Bedienungsanleitungen für die Mentor
 Die **externe** Kommunikation des Treffpunkt Deutsch erfolgt über die offizielle [TPD Homepage](https://www.treffpunkt-deutsch.org/).
 
 ## Onboarding für neue Mentoren
+### Ablauf der Anmeldung am TPD Tag 
+TPD Tag ist jeweils montags
+* 14:00 - 14:30 Uhr - Vorbereitung durch das Orga-Team
+* 14:30 - 15:00 Uhr - Eintreffen der Mentoren, Platzwahl und Registrierung der Tische
+* ab ca. 14:45 Uhr - Eintreffen der Mentees und (Neu-)Registrierung 
+* 15:00 - 17:00 Uhr - Lernphase
+
+### Lehr- und Lernmaterialien
+- siehe <https://www.treffpunkt-deutsch.org/lernmaterialien>
 
 ## Projekt DiRAm
 
