@@ -2,4 +2,6 @@
 
 ## Architektur
 
+[include:]()
+
 ## Bedienungsanleitung
