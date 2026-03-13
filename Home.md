@@ -8,7 +8,7 @@ Die **externe** Kommunikation des Treffpunkt Deutsch erfolgt über die offiziell
 
 ## Projekt DiRAm
 
-siehe []
+siehe [xxx](Digitale Registrierung und Anmeldung (DiRAm))
 
 ## 
  
