@@ -29,8 +29,8 @@ Alle weiteren Details, siehe [DiRAm Projektseiten](https://github.com/Rajazzo/TP
 
 ## Badge Generierung
 
-Jeder Mentor benötigt zukünftig ein Badge mit einem QR Code und einem Namen. Dieser Badge wird zur digitalen Anmeldung an den Trainingstagen benötigt.  
-Sobald der neue Mentor sich in der Datenbank registriert hat bzw. registriert wurde, bitte eine Mail mit dem Namen an <mailto:rajazzo@icloud.com> senden. Dann wird direkt ein neuer Badge erstellt.
+Jeder Mentor benötigt zukünftig ein Badge mit seinem Namen und QR-Code. Dieser Badge wird zur digitalen Anmeldung an den Trainingstagen benötigt.  
+Sobald der neue Mentor sich in der Datenbank registriert hat bzw. registriert wurde, bitte eine Mail mit dem Namen an <mailto:rajazzo@icloud.com> senden. Dann wird direkt ein neuer Badge erstellt und kann dann ab dem nächsten Termin verwendet werden.
  
  
  
