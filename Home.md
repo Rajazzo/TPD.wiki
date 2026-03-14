@@ -30,7 +30,7 @@ Sobald der neue Mentor sich in der Datenbank registriert hat bzw. registriert wu
 
 Das Projekt DiRAm - _Digitale Registrierung und Anmeldung_ - hat zum Ziel den Anmeldeprozess und die Tischzuordnung am TPD Tag zu optimieren. Dazu sind die Daten der Mentoren und Mentees in einer Datenbank hinterlegt und können dann bei der Anmeldung schnell zugewiesen werden.
 
-Alle weiteren Details, siehe [DiRAm Projektseiten](https://github.com/Rajazzo/TPD/TPD-DiRAm/architecture)
+Alle weiteren Details, siehe [DiRAm Projektseiten](https://github.com/Rajazzo/TPD/tree/main/TPD-DiRAm/architecture)
 
  
  
